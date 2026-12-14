@@ -2,7 +2,7 @@
   "name": "foundation/p-004-daftar",
   "description": "Daftar",
   "type": "project",
-  "license": "MIT",
+  "license": "proprietary",
   "require": {
     "ext-mbstring": "*",
     "ext-pdo": "*",
