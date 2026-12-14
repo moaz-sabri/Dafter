@@ -1,0 +1,20 @@
+<section class="setting-card">
+  <h3 class="setting-card-title">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+      <polyline points="7 10 12 15 17 10"/>
+      <line x1="12" y1="15" x2="12" y2="3"/>
+    </svg>
+    <span data-i18n="setting_backup.001">{{ t('setting_backup.001') }}</span>
+  </h3>
+  <p class="setting-card-desc" data-i18n="setting_backup.002">{{ t('setting_backup.002') }}</p>
+  <div class="setting-action-row">
+    <button class="btn btn-outline-secondary btn-sm" id="exportDataBtn">
+      <span>💾 <span data-i18n="setting_backup.003">{{ t('setting_backup.003') }}</span> (JSON)</span>
+    </button>
+    <label for="importDataInput" class="btn btn-outline-secondary btn-sm" style="cursor:pointer; display:inline-flex;">
+      <span>📂 <span data-i18n="setting_backup.004">{{ t('setting_backup.004') }}</span></span>
+    </label>
+    <input type="file" id="importDataInput" accept=".json,application/json" class="sr-only">
+  </div>
+</section>

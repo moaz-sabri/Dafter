@@ -1,0 +1,25 @@
+{% extends 'layouts/app.twig' %}
+
+{% set page = 'settings' %}
+{% set compactNotifications = true %}
+{% set activeTab = 'settings' %}
+{% set title = 'settings.001' %}
+{% set heading = 'settings.002' %}
+{% set description = 'settings.003' %}
+
+{% block content %}
+{% include 'partials/help-link.twig' with { class: 'settings-help-link', anchor: 'tips', title: 'settings.004', label: 'settings.005', text: 'settings.006' } %}
+<div class="settings-grid">
+  {% include 'settings/language.twig' %}
+  {% include 'settings/sync.twig' %}
+  {% include 'settings/account.twig' %}
+  {% include 'settings/calendar.twig' %}
+  {% include 'settings/theme.twig' %}
+  {% include 'settings/notifications.twig' %}
+  {% include 'settings/categories.twig' %}
+  {% include 'settings/backup.twig' %}
+  {% include 'settings/reset.twig' %}
+</div>
+{% endblock %}
+
+{% block quickAdd %}{% endblock %}

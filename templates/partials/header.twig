@@ -1,0 +1,28 @@
+<header class="app-header">
+  <div class="container app-container d-flex align-items-center gap-2 py-2">
+    <a class="brand" href="/" data-i18n="app.title">{{ t('app.title') }}</a>
+    {% include 'partials/nav.twig' %}
+    <div class="header-actions ms-auto">
+      <button class="btn-sync-status" id="syncStatusBtn" type="button" title="{{ t('partial_header.001') }}" data-i18n-title="partial_header.001">
+        <span class="sync-bullet" id="syncStatusBullet"></span>
+        <span id="syncStatusText" data-i18n="partial_header.007">{{ t('partial_header.007') }}</span>
+      </button>
+      <button class="btn-conflict-alert" id="conflictAlertBtn" type="button" title="{{ t('partial_header.002') }}" data-i18n-title="partial_header.002" style="display:none;">
+        <span aria-hidden="true">⚠︎</span>
+        <span><span data-i18n="changelog.017">{{ t('changelog.017') }}</span> (<span id="conflictAlertCount">0</span>)</span>
+      </button>
+      <button class="round-link" id="userProfileBtn" type="button" title="{{ t('auth.022') }}" data-i18n-title="auth.022">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        <span class="visually-hidden" id="userProfileName" data-i18n="partial_header.008">{{ t('partial_header.008') }}</span>
+      </button>
+      <button class="round-link" id="notifBtn" type="button" title="{{ t('partial_header.003') }}" data-i18n-title="partial_header.003" aria-label="{{ t('partial_header.004') }}" data-i18n-aria-label="partial_header.004">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+        <span class="notification-badge" id="notifBadge" style="display:none;">0</span>
+      </button>
+      <button class="round-link" id="themeToggleBtn" type="button" title="{{ t('partial_header.005') }}" data-i18n-title="partial_header.005" aria-label="{{ t('partial_header.006') }}" data-i18n-aria-label="partial_header.006">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+      </button>
+      <a class="round-link{{ page == 'guide' ? ' active' }}" href="/guide" title="{{ t('guide.010') }}" data-i18n-title="guide.010">؟</a>
+    </div>
+  </div>
+</header>

@@ -1,0 +1,88 @@
+{% extends 'layouts/base.twig' %}
+
+{% set page = 'guide' %}
+{% set title = 'guide.001' %}
+{% set description = 'guide.002' %}
+
+{% block body %}
+{% set activeTab = 'guide' %}
+{% include 'partials/header.twig' %}
+<main class="container app-container help-container py-3">
+  <div class="page-head">
+    <h1 class="h4" data-i18n="guide.005">{{ t('guide.005') }}</h1>
+    <span class="brand-date" data-i18n="guide.006">{{ t('guide.006') }}</span>
+  </div>
+  <section class="help-hero" aria-labelledby="helpHeroTitle">
+    <div class="help-hero-copy"><span class="help-kicker" data-i18n="guide.011">{{ t('guide.011') }}</span><h2 id="helpHeroTitle" data-i18n="guide.012">{{ t('guide.012') }}</h2><p data-i18n="guide.013">{{ t('guide.013') }}</p><a class="help-primary-link" href="/"><span data-i18n="guide.095">{{ t('guide.095') }}</span> <span class="dir-arrow">←</span></a></div>
+    <div class="help-hero-visual" aria-hidden="true"><div class="help-hero-note"><b data-i18n="agenda.014">{{ t('agenda.014') }}</b><span data-i18n="guide.014">{{ t('guide.014') }}</span><i>!</i></div><div class="help-hero-note muted"><b data-i18n="utils.001">{{ t('utils.001') }}</b><span data-i18n="guide.015">{{ t('guide.015') }}</span><i>✓</i></div></div>
+  </section>
+  <div class="help-layout">
+    <aside class="help-toc" aria-label="{{ t('guide.004') }}" data-i18n-aria-label="guide.004"><div class="help-toc-title" data-i18n="guide.016">{{ t('guide.016') }}</div><a href="#quick-start" data-i18n="guide.017">{{ t('guide.017') }}</a><a href="#daily-work" data-i18n="guide.018">{{ t('guide.018') }}</a><a href="#projects-workflow" data-i18n="entities.031">{{ t('entities.031') }}</a><a href="#parties" data-i18n="entities.048">{{ t('entities.048') }}</a><a href="#example" data-i18n="guide.019">{{ t('guide.019') }}</a><a href="#sync" data-i18n="guide.020">{{ t('guide.020') }}</a><a href="#family" data-i18n="family.023">{{ t('family.023') }}</a><a href="#tips" data-i18n="guide.021">{{ t('guide.021') }}</a></aside>
+    <div class="help-content">
+      <section class="help-section" id="quick-start">
+        <div class="help-section-heading"><span class="help-number" data-i18n="guide.022">{{ t('guide.022') }}</span><div><span class="help-section-kicker" data-i18n="guide.017">{{ t('guide.017') }}</span><h2 data-i18n="guide.023">{{ t('guide.023') }}</h2></div></div>
+        <div class="help-steps">
+          <article class="help-step"><span>01</span><div><h3 data-i18n="guide.024">{{ t('guide.024') }}</h3><p data-i18n="guide.025">{{ t('guide.025') }}</p></div></article>
+          <article class="help-step"><span>02</span><div><h3 data-i18n="guide.026">{{ t('guide.026') }}</h3><p data-i18n="guide.027">{{ t('guide.027') }}</p></div></article>
+          <article class="help-step"><span>03</span><div><h3 data-i18n="guide.028">{{ t('guide.028') }}</h3><p data-i18n="guide.029">{{ t('guide.029') }}</p></div></article>
+          <article class="help-step"><span>04</span><div><h3 data-i18n="guide.030">{{ t('guide.030') }}</h3><p data-i18n="guide.031">{{ t('guide.031') }}</p></div></article>
+        </div>
+      </section>
+      <section class="help-section" id="daily-work">
+        <div class="help-section-heading"><span class="help-number" data-i18n="guide.032">{{ t('guide.032') }}</span><div><span class="help-section-kicker" data-i18n="guide.033">{{ t('guide.033') }}</span><h2 data-i18n="guide.034">{{ t('guide.034') }}</h2></div></div>
+        <div class="help-action-grid">
+          <article class="help-action-card"><h3 data-i18n="changelog.020">{{ t('changelog.020') }}</h3><p><span data-i18n="guide.096">{{ t('guide.096') }}</span></p><div class="help-mini-example" data-i18n="guide.035">{{ t('guide.035') }}</div></article>
+          <article class="help-action-card"><h3 data-i18n="dialog_task.003">{{ t('dialog_task.003') }}</h3><p data-i18n="guide.036">{{ t('guide.036') }}</p><div class="help-mini-example" data-i18n="guide.037">{{ t('guide.037') }}</div></article>
+          <article class="help-action-card"><h3 data-i18n="guide.038">{{ t('guide.038') }}</h3><p data-i18n="guide.039">{{ t('guide.039') }}</p><div class="help-mini-example" data-i18n="guide.040">{{ t('guide.040') }}</div></article>
+        </div>
+        <p class="help-note"><strong data-i18n="guide.041">{{ t('guide.041') }}</strong> <span data-i18n="guide.097">{{ t('guide.097') }}</span></p>
+        <p class="help-note"><strong data-i18n="guide.042">{{ t('guide.042') }}</strong> <span data-i18n="guide.098">{{ t('guide.098') }}</span></p>
+      </section>
+      <section class="help-section" id="projects-workflow">
+        <div class="help-section-heading"><span class="help-number" data-i18n="guide.043">{{ t('guide.043') }}</span><div><span class="help-section-kicker" data-i18n="entities.031">{{ t('entities.031') }}</span><h2 data-i18n="guide.044">{{ t('guide.044') }}</h2></div></div>
+        <div class="help-steps">
+          <article class="help-step"><span>01</span><div><h3 data-i18n="guide.045">{{ t('guide.045') }}</h3><p data-i18n="guide.046">{{ t('guide.046') }}</p></div></article>
+          <article class="help-step"><span>02</span><div><h3 data-i18n="guide.047">{{ t('guide.047') }}</h3><p data-i18n="guide.048">{{ t('guide.048') }}</p></div></article>
+          <article class="help-step"><span>03</span><div><h3 data-i18n="guide.049">{{ t('guide.049') }}</h3><p data-i18n="guide.050">{{ t('guide.050') }}</p></div></article>
+          <article class="help-step"><span>04</span><div><h3 data-i18n="guide.051">{{ t('guide.051') }}</h3><p data-i18n="guide.052">{{ t('guide.052') }}</p></div></article>
+        </div>
+      </section>
+      <section class="help-section" id="parties">
+        <div class="help-section-heading"><span class="help-number" data-i18n="guide.053">{{ t('guide.053') }}</span><div><span class="help-section-kicker" data-i18n="entities.048">{{ t('entities.048') }}</span><h2 data-i18n="guide.054">{{ t('guide.054') }}</h2></div></div>
+        <p class="help-note" data-i18n="guide.055">{{ t('guide.055') }}</p>
+      </section>
+      <section class="help-section help-example-section" id="example">
+        <div class="help-section-heading"><span class="help-number" data-i18n="guide.056">{{ t('guide.056') }}</span><div><span class="help-section-kicker" data-i18n="guide.019">{{ t('guide.019') }}</span><h2 data-i18n="guide.057">{{ t('guide.057') }}</h2></div></div>
+        <div class="help-example"><div class="help-example-side"><span class="help-example-label" data-i18n="guide.058">{{ t('guide.058') }}</span><h3 data-i18n="guide.059">{{ t('guide.059') }}</h3><p data-i18n="guide.060">{{ t('guide.060') }}</p></div><div class="help-example-timeline"><div><b data-i18n="guide.061">{{ t('guide.061') }}</b><span><span data-i18n="guide.099">{{ t('guide.099') }}</span></span></div><div><b data-i18n="guide.062">{{ t('guide.062') }}</b><span><span data-i18n="guide.100">{{ t('guide.100') }}</span></span></div><div><b data-i18n="guide.063">{{ t('guide.063') }}</b><span><span data-i18n="guide.101">{{ t('guide.101') }}</span></span></div><div><b data-i18n="guide.064">{{ t('guide.064') }}</b><span data-i18n="guide.065">{{ t('guide.065') }}</span></div></div></div>
+      </section>
+      <section class="help-section" id="sync">
+        <div class="help-section-heading"><span class="help-number" data-i18n="guide.066">{{ t('guide.066') }}</span><div><span class="help-section-kicker" data-i18n="guide.020">{{ t('guide.020') }}</span><h2 data-i18n="guide.067">{{ t('guide.067') }}</h2></div></div>
+        <div class="help-tips">
+          <div><b data-i18n="guide.068">{{ t('guide.068') }}</b><span data-i18n="guide.069">{{ t('guide.069') }}</span></div>
+          <div><b data-i18n="guide.070">{{ t('guide.070') }}</b><span data-i18n="guide.071">{{ t('guide.071') }}</span></div>
+          <div><b data-i18n="changelog.009">{{ t('changelog.009') }}</b><span data-i18n="guide.072">{{ t('guide.072') }}</span></div>
+          <div><b data-i18n="auth.014">{{ t('auth.014') }}</b><span data-i18n="guide.073">{{ t('guide.073') }}</span></div>
+        </div>
+      </section>
+      <section class="help-section" id="family">
+        <div class="help-section-heading"><span class="help-number" data-i18n="guide.074">{{ t('guide.074') }}</span><div><span class="help-section-kicker" data-i18n="family.023">{{ t('family.023') }}</span><h2 data-i18n="guide.075">{{ t('guide.075') }}</h2></div></div>
+        <div class="help-tips">
+          <div><b data-i18n="guide.076">{{ t('guide.076') }}</b><span data-i18n="guide.077">{{ t('guide.077') }}</span></div>
+          <div><b data-i18n="guide.078">{{ t('guide.078') }}</b><span data-i18n="guide.079">{{ t('guide.079') }}</span></div>
+          <div><b data-i18n="guide.080">{{ t('guide.080') }}</b><span data-i18n="guide.081">{{ t('guide.081') }}</span></div>
+          <div><b data-i18n="guide.082">{{ t('guide.082') }}</b><span data-i18n="guide.083">{{ t('guide.083') }}</span></div>
+        </div>
+      </section>
+      <section class="help-section" id="tips">
+        <div class="help-section-heading"><span class="help-number" data-i18n="guide.084">{{ t('guide.084') }}</span><div><span class="help-section-kicker" data-i18n="guide.085">{{ t('guide.085') }}</span><h2 data-i18n="guide.086">{{ t('guide.086') }}</h2></div></div>
+        <div class="help-tips">
+          <div><b data-i18n="guide.087">{{ t('guide.087') }}</b><span data-i18n="guide.088">{{ t('guide.088') }}</span></div>
+          <div><b data-i18n="guide.089">{{ t('guide.089') }}</b><span data-i18n="guide.090">{{ t('guide.090') }}</span></div>
+          <div><b data-i18n="guide.091">{{ t('guide.091') }}</b><span data-i18n="guide.092">{{ t('guide.092') }}</span></div>
+          <div><b data-i18n="guide.093">{{ t('guide.093') }}</b><span data-i18n="guide.094">{{ t('guide.094') }}</span></div>
+        </div>
+      </section>
+    </div>
+  </div>
+</main>
+{% endblock %}
